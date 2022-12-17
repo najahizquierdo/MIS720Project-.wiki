@@ -1,0 +1,27 @@
+**# #Data Preparation**
+**Data Source:** We utilized a historical database with over 30 tables. This included stats for games, batters, pitchers, stadiums, leagues, etc. 
+**Data preparations:** In order to create my SQL tables I utilized were game, boxscore, pitcher_counts, and batter_counts. 
+**_My SQL tables consisted of: _**
+* **last100games:**  which holds the games within the last 100 days.
+> * game_id
+> * away and home team_id: both team’s ID numbers
+> * local_date: the date of the game 
+> * winner_home_or_away: ‘H’ or ‘A’ value determining the winner of the given game. 
+* **away_stats_rolling and home_stats_rolling:** the stat calculations for each team which joins last100games to only allow for stats from the last 100 days. This table also includes batting and pitcher counts are joined by game_id and team_id
+> * Game_id, team_id
+> * BB9/[Bases on balls per 9 innings pitched](https://en.wikipedia.org/wiki/Bases_on_balls_per_9_innings_pitched): base on balls multiplied by 9, divided by innings
+> * ERA/[Earned run average](https://en.wikipedia.org/wiki/Earned_run_average): total number of earned runs multiplied by 9, divided by innings pitched
+> * PFR/[Power finesse ratio](https://en.wikipedia.org/wiki/Power_finesse_ratio): strikeouts plus walks divided by innings pitched
+> * GF/[Ground ball fly ball ratio](https://en.wikipedia.org/wiki/Ground_ball_fly_ball_ratio): ground balls allowed divided by fly balls allowed
+> * WHIP/[Walks and hits per inning pitched](https://en.wikipedia.org/wiki/Walks_plus_hits_per_inning_pitched): average number of walks and hits allowed by the pitcher per inning
+> * K9/[Strikeouts per 9 innings pitched](https://en.wikipedia.org/wiki/Strikeouts_per_9_innings_pitched): strikeouts times nine divided by innings pitched
+> * BA/[Batting average](https://en.wikipedia.org/wiki/Batting_average_(baseball)): hits divided by at bats
+> * SLG/[Slugging percentage](https://en.wikipedia.org/wiki/Slugging_percentage): total bases achieved on hits divided by at-bats
+> * ISO/[Isolated power](https://en.wikipedia.org/wiki/Isolated_power): batting average minus slugging percentage
+> * OBP/[On-base percentage](https://en.wikipedia.org/wiki/On-base_percentage): times reached base divided by at bats plus walks plus hit by pitch plus sacrifice flies
+> * GDP/[Ground into double play](https://en.wikipedia.org/wiki/Double_play): number of ground ball hits that became double plays
+* **final_results:** this combines both teams stats and game information
+> * game_id
+> * game_winner (winner_home_or_away)
+> * binary_winner: this converts winner_home_or_away into 1 or 0 for modeling
+> * All given stats from away_stats_rolling and home_stats_rolling
