@@ -1,4 +1,4 @@
-**# #Data Preparation**
+# **Data Preparation**
 **Data Source:** We utilized a historical database with over 30 tables. This included stats for games, batters, pitchers, stadiums, leagues, etc. 
 **Data preparations:** In order to create my SQL tables I utilized were game, boxscore, pitcher_counts, and batter_counts. 
 **_My SQL tables consisted of: _**
