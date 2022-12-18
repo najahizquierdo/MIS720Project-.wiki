@@ -3,7 +3,7 @@
 
 **Data preparations:** In order to create my SQL tables I utilized were game, boxscore, pitcher_counts, and batter_counts. 
 ***
-**_My SQL tables consisted of: _**
+** My SQL tables consisted of: **
 * **last100games:**  which holds the games within the last 100 days.
 > * game_id
 > * away and home team_id: both team’s ID numbers
@@ -35,10 +35,13 @@ My features, with the exception of game_winner were all continuous. For the sake
 I utilized a correlation matrix to examine the independent variables within the predictors and see if they are related. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/corr_matrix.png?raw=true)
 ***
-## Logistic Regression
+
+# **Models**
+* ## Logistic Regression
 I ran a logistic regression model on each feature, paired up with 'binary_winner' to analyze the correlation coefficient, p-values, and t-values. My model had a lot of discrepancies and was not showing any linear relationships. The confusion matrix showed that this model had .71 accuracy. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logreg.png)
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logregcm.png)
 ***
-##Brute Force 
+* ##Brute Force 
+
 
