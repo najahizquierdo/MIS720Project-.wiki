@@ -31,4 +31,4 @@
 
 # **Feature Analysis**
 My features, with the exception of game_winner were all continuous. For the sake of modeling, I added 'binary_winner' which converts 'H' and 'A' to 1 and 0 in order to avoid any mishaps within the data modeling process. I utilized a correlation matrix to examine the independent variables within the predictors and see if they are related. 
-![](plots/corr_matrix.png)
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/corr_matrix.png?raw=true)
