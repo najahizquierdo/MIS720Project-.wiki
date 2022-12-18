@@ -9,7 +9,6 @@
 > * away and home team_id: both team’s ID numbers
 > * local_date: the date of the game 
 > * winner_home_or_away: ‘H’ or ‘A’ value determining the winner of the given game. 
-***
 * **away_stats_rolling and home_stats_rolling:** the stat calculations for each team which joins last100games to only allow for stats from the last 100 days. This table also includes batting and pitcher counts are joined by game_id and team_id
 > * Game_id, team_id
 > * BB9/[Bases on balls per 9 innings pitched](https://en.wikipedia.org/wiki/Bases_on_balls_per_9_innings_pitched): base on balls multiplied by 9, divided by innings
@@ -23,9 +22,13 @@
 > * ISO/[Isolated power](https://en.wikipedia.org/wiki/Isolated_power): batting average minus slugging percentage
 > * OBP/[On-base percentage](https://en.wikipedia.org/wiki/On-base_percentage): times reached base divided by at bats plus walks plus hit by pitch plus sacrifice flies
 > * GDP/[Ground into double play](https://en.wikipedia.org/wiki/Double_play): number of ground ball hits that became double plays
-***
 * **final_results:** this combines both teams stats and game information
 > * game_id
 > * game_winner (winner_home_or_away)
 > * binary_winner: this converts winner_home_or_away into 1 or 0 for modeling
 > * All given stats from away_stats_rolling and home_stats_rolling
+***
+
+# **Feature Analysis**
+My features, with the exception of game_winner were all continuous. For the sake of modeling, I added 'binary_winner' which converts 'H' and 'A' to 1 and 0 in order to avoid any mishaps within the data modeling process. I utilized a correlation matrix to examine the independent variables within the predictors and see if they are related. 
+![](plots/corr_matrix.png)
