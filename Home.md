@@ -1,9 +1,10 @@
+# **BDA-602 Machine Learning For Predicting Home Team Wins 
+
 # **Data Preparation**
 ## **Data Source:** 
 We utilized a historical database with over 30 tables. This included stats for games, batters, pitchers, stadiums, leagues, etc. 
 ## **SQL Prep:** 
 In order to create my SQL tables I utilized were game, boxscore, pitcher_counts, and batter_counts. 
-***
 **My SQL tables consisted of:**
 * **last100games:**  which holds the games within the last 100 days.
 > * game_id
