@@ -30,5 +30,15 @@
 ***
 
 # **Feature Analysis**
-My features, with the exception of game_winner were all continuous. For the sake of modeling, I added 'binary_winner' which converts 'H' and 'A' to 1 and 0 in order to avoid any mishaps within the data modeling process. I utilized a correlation matrix to examine the independent variables within the predictors and see if they are related. 
+My features, with the exception of game_winner were all continuous. For the sake of modeling, I added 'binary_winner' which converts 'H' and 'A' to 1 and 0 in order to avoid any mishaps within the data modeling process. 
+## Correlation Matrix
+I utilized a correlation matrix to examine the independent variables within the predictors and see if they are related. 
 ![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/corr_matrix.png?raw=true)
+***
+## Logistic Regression
+I ran a logistic regression model on each feature, paired up with 'binary_winner' to analyze the correlation coefficient, p-values, and t-values. My model had a lot of discrepancies and was not showing any linear relationships. The confusion matrix showed that this model had .71 accuracy. 
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logreg.png)
+![](https://github.com/najahizquierdo/BDA602-Najah/blob/final/plots/logregcm.png)
+***
+##Brute Force 
+
